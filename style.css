@@ -120,6 +120,7 @@ p {
 	}
 	.bas {
 		display: flex;
+        width: 100%;
 	}
 	.droite {
 		width: 51%;
@@ -165,23 +166,23 @@ p {
 		}
 		.orange {
 			width: 30%;
-			height: 493px;
+			height: 470px;
 		}
 		.vert {
 			width: 50%;
-			height: 493px;
+			height: 470px;
 		}
 		.violet {
 			width: 50%;
-			height: 493px;
+			height: 470px;
 		}
 		.cyan {
 			width: 50%;
-			height: 493px;
+			height: 470px;
 		}
 		.jaune {
 			width: 50%;
-			height: 493px;
+			height: 470px;
 		}
 		.droite {
 			width: 70%;
