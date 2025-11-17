@@ -159,27 +159,29 @@ p {
 			flex-direction: row;
 		}
 		.top {
-			gap: 64px;
+			justify-content: space-around;
+            width: 100%;
+            padding: 16px 0px;
 		}
 		.orange {
 			width: 30%;
-			height: 428px;
+			height: 493px;
 		}
 		.vert {
 			width: 50%;
-			height: 428px;
+			height: 493px;
 		}
 		.violet {
 			width: 50%;
-			height: 428px;
+			height: 493px;
 		}
 		.cyan {
 			width: 50%;
-			height: 428px;
+			height: 493px;
 		}
 		.jaune {
 			width: 50%;
-			height: 428px;
+			height: 493px;
 		}
 		.droite {
 			width: 70%;
